@@ -7,6 +7,10 @@
     <meta name="color-scheme" content="light">
     <meta name="supported-color-schemes" content="light">
     <style>
+        :root {
+            --color-primary: #f8b92c;
+        }
+
         @media only screen and (max-width: 600px) {
             .inner-body {
                 width: 100% !important;
@@ -56,8 +60,8 @@
                             <tr>
                                 <td class="body" width="100%" cellpadding="0" cellspacing="0"
                                     style="box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; position: relative; -premailer-cellpadding: 0; -premailer-cellspacing: 0; -premailer-width: 100%; background-color: #edf2f7; border-bottom: 1px solid #edf2f7; border-top: 1px solid #edf2f7; margin: 0; padding: 0; width: 100%; border: hidden !important;">
-                                    <table class="inner-body" align="center" width="570" cellpadding="0"
-                                        cellspacing="0" role="presentation"
+                                    <table class="inner-body" align="center" width="570" cellpadding="0" cellspacing="0"
+                                        role="presentation"
                                         style="box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; position: relative; -premailer-cellpadding: 0; -premailer-cellspacing: 0; -premailer-width: 570px; background-color: #ffffff; border-color: #e8e5ef; border-radius: 15px; border-width: 1px; box-shadow: 0 2px 0 rgba(0, 0, 150, 0.025), 2px 4px 0 rgba(0, 0, 150, 0.015); margin: 0 auto; padding: 0; width: 570px;">
                                         <!-- Body content -->
                                         <tbody>
@@ -66,7 +70,8 @@
                                                     style="box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; position: relative; max-width: 100vw; padding: 32px;">
                                                     <p
                                                         style="box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; position: relative; font-size: 16px; line-height: 1.5em; margin-top: 0; text-align: left;">
-                                                        You are receiving this email because we received a password reset request for your account.</p>
+                                                        You are receiving this email because we received a password
+                                                        reset request for your account.</p>
                                                     <table class="action" align="center" width="100%" cellpadding="0"
                                                         cellspacing="0" role="presentation"
                                                         style="box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; position: relative; -premailer-cellpadding: 0; -premailer-cellspacing: 0; -premailer-width: 100%; margin: 30px auto; padding: 0; text-align: center; width: 100%;">
@@ -81,8 +86,8 @@
                                                                             <tr>
                                                                                 <td align="center"
                                                                                     style="box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; position: relative;">
-                                                                                    <table border="0"
-                                                                                        cellpadding="0" cellspacing="0"
+                                                                                    <table border="0" cellpadding="0"
+                                                                                        cellspacing="0"
                                                                                         role="presentation"
                                                                                         style="box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; position: relative;">
                                                                                         <tbody>
@@ -93,7 +98,9 @@
                                                                                                         rel="noopener noreferrer"
                                                                                                         href="{{ $url }}"
                                                                                                         class="button button-primary"
-                                                                                                        style="box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; position: relative; -webkit-text-size-adjust: none; border-radius: 4px; color: #fff; display: inline-block; overflow: hidden; text-decoration: none; background-color: #85b82c; border-bottom: 8px solid #85b82c; border-left: 18px solid #85b82c; border-right: 18px solid #85b82c; border-top: 8px solid #85b82c;">Reset your password</a>
+                                                                                                        style="box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; position: relative; -webkit-text-size-adjust: none; border-radius: 4px; color: #fff; display: inline-block; overflow: hidden; text-decoration: none; background-color: var(--color-primary); border-bottom: 8px solid var(--color-primary); border-left: 18px solid var(--color-primary); border-right: 18px solid var(--color-primary); border-top: 8px solid var(--color-primary);">Reset
+                                                                                                        your
+                                                                                                        password</a>
                                                                                                 </td>
                                                                                             </tr>
                                                                                         </tbody>
@@ -108,7 +115,8 @@
                                                     </table>
                                                     <p
                                                         style="box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; position: relative; font-size: 16px; line-height: 1.5em; margin-top: 0; text-align: left;">
-                                                        If you did not request a password reset, no further action is required.
+                                                        If you did not request a password reset, no further action is
+                                                        required.
                                                     </p>
                                                 </td>
                                             </tr>

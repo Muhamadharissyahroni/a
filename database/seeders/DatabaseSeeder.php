@@ -2,7 +2,7 @@
 
 namespace Database\Seeders;
 
-use App\Models\User;
+// use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
 class DatabaseSeeder extends Seeder
@@ -12,16 +12,10 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // Seeder untuk User admin
-        User::create([
-            'name' => 'Admin',
-            'email' => 'admin@gmail.com',
-            'password' => bcrypt('Angeom.123'),
-            'email_verified_at' => now(),
-            'role' => 'admin',
-        ]);
 
-        // Panggil seeder siswa
-        $this->call(Siswa::class);
+        $this->call([
+            AdminSeeder::class,
+            SekolahSeeder::class
+        ]);
     }
 }

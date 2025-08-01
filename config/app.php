@@ -123,4 +123,10 @@ return [
         'store' => env('APP_MAINTENANCE_STORE', 'database'),
     ],
 
+    /*
+    /*--------------------------------------------------------------------------
+    | Password Default
+    */
+    'password_default' => env('DEFAULT_USER_PASSWORD', 'password123'),
+
 ];

@@ -1,4 +1,3 @@
-auth.php
 <?php
 
 return [
@@ -14,6 +13,7 @@ return [
     */
 
     'failed'   => 'Identitas tersebut tidak cocok dengan data kami.',
-    'password' => 'Kata sandi yang Anda masukkan salah',
     'throttle' => 'Terlalu banyak usaha masuk. Silahkan coba lagi dalam :seconds detik.',
+    'password' => 'Password salah atau tidak cocok.',
+    'deactivated' => 'Akun Anda telah dinonaktifkan, silahkan hubungi admin.',
 ];
